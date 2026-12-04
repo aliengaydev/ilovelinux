@@ -1,0 +1,13 @@
+# Keep only sources and reports inside lab folders:
+# executables, object files and generated test files are reproducible.
+labs/*/*
+!labs/*/*.c
+!labs/*/*.h
+!labs/*/README.md
+
+*.o
+*.i
+*.s
+*.out
+core
+core.*
